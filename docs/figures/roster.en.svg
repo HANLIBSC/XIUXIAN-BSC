@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="425" viewBox="0 0 1000 425" role="img" aria-labelledby="title desc">
+<title id="title">Living cultivators over the first 136 turns</title><desc id="desc">A count every four turns, including new recruits, replacements and new registrations.</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1000" height="425" fill="#151a28"/>
+<text x="40" y="52" text-anchor="start" font-size="30" font-weight="650" fill="#fff6df">Living cultivators over the first 136 turns</text>
+<text x="40" y="88" text-anchor="start" font-size="20" font-weight="400" fill="#c6cde0">A count every four turns, including new recruits, replacements and new registrations.</text>
+<path d="M98 350H914" stroke="#424c61" stroke-width="1" fill="none" />
+<text x="79" y="356" text-anchor="end" font-size="19" font-weight="400" fill="#c6cde0">0</text>
+<path d="M98 297.2H914" stroke="#424c61" stroke-width="1" fill="none" />
+<text x="79" y="303.2" text-anchor="end" font-size="19" font-weight="400" fill="#c6cde0">400</text>
+<path d="M98 244.39999999999998H914" stroke="#424c61" stroke-width="1" fill="none" />
+<text x="79" y="250.39999999999998" text-anchor="end" font-size="19" font-weight="400" fill="#c6cde0">800</text>
+<path d="M98 191.6H914" stroke="#424c61" stroke-width="1" fill="none" />
+<text x="79" y="197.6" text-anchor="end" font-size="19" font-weight="400" fill="#c6cde0">1200</text>
+<path d="M98 138.79999999999998H914" stroke="#424c61" stroke-width="1" fill="none" />
+<text x="79" y="144.79999999999998" text-anchor="end" font-size="19" font-weight="400" fill="#c6cde0">1600</text>
+<path d="M98 350 L98 328.352 L122 312.116 L146 312.116 L170 310.664 L194 306.308 L218 296.804 L242 288.62 L266 281.624 L290 274.892 L314 271.724 L338 263.408 L362 254.564 L386 244.796 L410 240.968 L434 227.504 L458 208.628 L482 202.55599999999998 L506 193.052 L530 189.75199999999998 L554 190.148 L578 192.392 L602 194.108 L626 186.98 L650 184.736 L674 179.32399999999998 L698 173.648 L722 175.49599999999998 L746 175.1 L770 169.952 L794 168.10399999999998 L818 167.17999999999998 L842 164.54 L866 157.148 L890 148.964 L914 143.15599999999998 L914 350Z" stroke="none" stroke-width="0" fill="#463932" />
+<path d="M98 328.352 L122 312.116 L146 312.116 L170 310.664 L194 306.308 L218 296.804 L242 288.62 L266 281.624 L290 274.892 L314 271.724 L338 263.408 L362 254.564 L386 244.796 L410 240.968 L434 227.504 L458 208.628 L482 202.55599999999998 L506 193.052 L530 189.75199999999998 L554 190.148 L578 192.392 L602 194.108 L626 186.98 L650 184.736 L674 179.32399999999998 L698 173.648 L722 175.49599999999998 L746 175.1 L770 169.952 L794 168.10399999999998 L818 167.17999999999998 L842 164.54 L866 157.148 L890 148.964 L914 143.15599999999998" stroke="#f7c373" stroke-width="4" fill="none" />
+<circle cx="98" cy="328.352" r="6" fill="#f7c373"/>
+<text x="119" y="312.352" text-anchor="middle" font-size="21" font-weight="600" fill="#fff6df">164</text>
+<text x="98" y="389" text-anchor="middle" font-size="19" font-weight="400" fill="#c6cde0">T0</text>
+<circle cx="290" cy="274.892" r="6" fill="#f7c373"/>
+<text x="290" y="258.892" text-anchor="middle" font-size="21" font-weight="600" fill="#fff6df">569</text>
+<text x="290" y="389" text-anchor="middle" font-size="19" font-weight="400" fill="#c6cde0">T32</text>
+<circle cx="482" cy="202.55599999999998" r="6" fill="#f7c373"/>
+<text x="482" y="186.55599999999998" text-anchor="middle" font-size="21" font-weight="600" fill="#fff6df">1117</text>
+<text x="482" y="389" text-anchor="middle" font-size="19" font-weight="400" fill="#c6cde0">T64</text>
+<circle cx="674" cy="179.32399999999998" r="6" fill="#f7c373"/>
+<text x="674" y="163.32399999999998" text-anchor="middle" font-size="21" font-weight="600" fill="#fff6df">1293</text>
+<text x="674" y="389" text-anchor="middle" font-size="19" font-weight="400" fill="#c6cde0">T96</text>
+<circle cx="914" cy="143.15599999999998" r="6" fill="#f7c373"/>
+<text x="914" y="127.15599999999998" text-anchor="middle" font-size="21" font-weight="600" fill="#fff6df">1567</text>
+<text x="914" y="389" text-anchor="middle" font-size="19" font-weight="400" fill="#c6cde0">T136</text>
+</g>
+</svg>

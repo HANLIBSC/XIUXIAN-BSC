@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="442" viewBox="0 0 1000 442" role="img" aria-labelledby="title desc">
+<title id="title">修行 · 每一步需要多少修为</title><desc id="desc">每条显示单次消耗。右侧是从炼气开始的累计消耗。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1000" height="442" fill="#151a28"/>
+<text x="40" y="52" text-anchor="start" font-size="30" font-weight="650" fill="#fff6df">修行 · 每一步需要多少修为</text>
+<text x="40" y="88" text-anchor="start" font-size="20" font-weight="400" fill="#c6cde0">每条显示单次消耗。右侧是从炼气开始的累计消耗。</text>
+<text x="948" y="128" text-anchor="end" font-size="19" font-weight="400" fill="#c6cde0">累计</text>
+<text x="42" y="165" text-anchor="start" font-size="21" font-weight="400" fill="#fff6df">进入炼气</text>
+<rect x="275" y="144" width="139.5" height="23" fill="#f7c373"/>
+<text x="431.5" y="165" text-anchor="start" font-size="20" font-weight="600" fill="#fff6df">30</text>
+<text x="948" y="165" text-anchor="end" font-size="22" font-weight="400" fill="#c6cde0">30</text>
+<text x="42" y="220" text-anchor="start" font-size="21" font-weight="400" fill="#fff6df">进入筑基</text>
+<rect x="275" y="199" width="209.25000000000003" height="23" fill="#f7c373"/>
+<text x="501.25" y="220" text-anchor="start" font-size="20" font-weight="600" fill="#fff6df">45</text>
+<text x="948" y="220" text-anchor="end" font-size="22" font-weight="400" fill="#c6cde0">75</text>
+<text x="42" y="275" text-anchor="start" font-size="21" font-weight="400" fill="#fff6df">进入金丹</text>
+<rect x="275" y="254" width="302.25" height="23" fill="#f7c373"/>
+<text x="594.25" y="275" text-anchor="start" font-size="20" font-weight="600" fill="#fff6df">65</text>
+<text x="948" y="275" text-anchor="end" font-size="22" font-weight="400" fill="#c6cde0">140</text>
+<text x="42" y="330" text-anchor="start" font-size="21" font-weight="400" fill="#fff6df">进入元婴</text>
+<rect x="275" y="309" width="409.20000000000005" height="23" fill="#f7c373"/>
+<text x="701.2" y="330" text-anchor="start" font-size="20" font-weight="600" fill="#fff6df">88</text>
+<text x="948" y="330" text-anchor="end" font-size="22" font-weight="400" fill="#c6cde0">228</text>
+<text x="42" y="385" text-anchor="start" font-size="21" font-weight="400" fill="#fff6df">进入化神</text>
+<rect x="275" y="364" width="520.8000000000001" height="23" fill="#ff9176"/>
+<text x="812.8000000000001" y="385" text-anchor="start" font-size="20" font-weight="600" fill="#fff6df">112</text>
+<text x="948" y="385" text-anchor="end" font-size="22" font-weight="400" fill="#c6cde0">340</text>
+</g>
+</svg>

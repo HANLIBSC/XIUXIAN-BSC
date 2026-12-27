@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="417" viewBox="0 0 1000 417" role="img" aria-labelledby="title desc">
+<title id="title">How one shipment becomes a bridge span</title><desc id="desc">A span takes 4 timber, 2 ore and 2 grain. This example arrives intact.</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1000" height="417" fill="#151a28"/>
+<text x="40" y="52" text-anchor="start" font-size="30" font-weight="650" fill="#fff6df">How one shipment becomes a bridge span</text>
+<text x="40" y="88" text-anchor="start" font-size="20" font-weight="400" fill="#c6cde0">A span takes 4 timber, 2 ore and 2 grain. This example arrives intact.</text>
+<path d="M206 188h91m-10 -8l10 8 -10 8" stroke="#c6cde0" stroke-width="2.5" fill="none" />
+<path d="M451 188h91m-10 -8l10 8 -10 8" stroke="#c6cde0" stroke-width="2.5" fill="none" />
+<path d="M696 188h91m-10 -8l10 8 -10 8" stroke="#c6cde0" stroke-width="2.5" fill="none" />
+<path d="M70 168L129 138 188 168 173 170H82Z" stroke="#f7c373" stroke-width="3" fill="#493827" />
+<path d="M85 173V221H173V173M74 222H184M116 221V184H144V221" stroke="#f7c373" stroke-width="4" fill="none" />
+<path d="M314 205Q370 217 436 203L419 226H340Z" stroke="#f7c373" stroke-width="3" fill="#493827" />
+<path d="M372 207V126M376 131Q402 149 413 190L376 198ZM363 151L329 192H363Z" stroke="#ff9176" stroke-width="3" fill="#663730" />
+<path d="M548 220H640M574 220V136L654 153H554M592 220L575 163M631 154V181" stroke="#f7c373" stroke-width="4" fill="none" />
+<rect x="611" y="181" width="39" height="30" fill="#ff9176"/>
+<path d="M792 164H934M802 169V221H813C816 164 907 164 912 221H924V169M798 154H929" stroke="#f7c373" stroke-width="4" fill="none" />
+<path d="M804 146v18" stroke="#f7c373" stroke-width="3" fill="none" />
+<path d="M834 146v18" stroke="#f7c373" stroke-width="3" fill="none" />
+<path d="M864 146v18" stroke="#f7c373" stroke-width="3" fill="none" />
+<path d="M894 146v18" stroke="#f7c373" stroke-width="3" fill="none" />
+<path d="M924 146v18" stroke="#f7c373" stroke-width="3" fill="none" />
+<text x="129" y="274" text-anchor="middle" font-size="25" font-weight="600" fill="#fff6df">Dispatch</text>
+<text x="129" y="310" text-anchor="middle" font-size="20" font-weight="400" fill="#c6cde0">Stock debited</text>
+<text x="374" y="274" text-anchor="middle" font-size="25" font-weight="600" fill="#fff6df">Escort</text>
+<text x="374" y="310" text-anchor="middle" font-size="20" font-weight="400" fill="#c6cde0">Stay for 6 s</text>
+<text x="619" y="274" text-anchor="middle" font-size="25" font-weight="600" fill="#fff6df">Delivery</text>
+<text x="619" y="310" text-anchor="middle" font-size="20" font-weight="400" fill="#c6cde0">Check all supplies</text>
+<text x="864" y="274" text-anchor="middle" font-size="25" font-weight="600" fill="#fff6df">Build</text>
+<text x="864" y="310" text-anchor="middle" font-size="20" font-weight="400" fill="#c6cde0">Add one span</text>
+<rect x="42" y="348" width="108" height="11" fill="#f7c373"/>
+<rect x="157" y="348" width="108" height="11" fill="#424c61"/>
+<rect x="272" y="348" width="108" height="11" fill="#424c61"/>
+<rect x="387" y="348" width="108" height="11" fill="#424c61"/>
+<rect x="502" y="348" width="108" height="11" fill="#424c61"/>
+<rect x="617" y="348" width="108" height="11" fill="#424c61"/>
+<rect x="732" y="348" width="108" height="11" fill="#424c61"/>
+<rect x="847" y="348" width="108" height="11" fill="#424c61"/>
+<text x="42" y="392" text-anchor="start" font-size="20" font-weight="400" fill="#f7c373">After eight spans, the next voyage on this route takes 30 seconds instead of 60.</text>
+</g>
+</svg>

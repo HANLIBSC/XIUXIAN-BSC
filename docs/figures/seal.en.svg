@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="558" viewBox="0 0 1000 558" role="img" aria-labelledby="title desc">
+<title id="title">What happens when you issue a seal</title><desc id="desc">Shared mode. Issuance and online rechecks contact BSC mainnet.</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1000" height="558" fill="#151a28"/>
+<text x="40" y="52" text-anchor="start" font-size="30" font-weight="650" fill="#fff6df">What happens when you issue a seal</text>
+<text x="40" y="88" text-anchor="start" font-size="20" font-weight="400" fill="#c6cde0">Shared mode. Issuance and online rechecks contact BSC mainnet.</text>
+<text x="130" y="147" text-anchor="middle" font-size="24" font-weight="650" fill="#f7c373">Browser</text>
+<path d="M130 165V505" stroke="#424c61" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
+<text x="493" y="147" text-anchor="middle" font-size="24" font-weight="650" fill="#f7c373">Local server</text>
+<path d="M493 165V505" stroke="#424c61" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
+<text x="866" y="147" text-anchor="middle" font-size="24" font-weight="650" fill="#f7c373">BSC node</text>
+<path d="M866 165V505" stroke="#424c61" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
+<path d="M130 209H493m-10 -7l10 7 -10 7" stroke="#fff6df" stroke-width="2.5" fill="none" />
+<text x="311.5" y="197" text-anchor="middle" font-size="20" font-weight="400" fill="#fff6df">Request with public key</text>
+<path d="M493 265H130m10 -7l-10 7 10 7" stroke="#fff6df" stroke-width="2.5" fill="none" />
+<text x="311.5" y="253" text-anchor="middle" font-size="20" font-weight="400" fill="#fff6df">Event and 120 s challenge</text>
+<path d="M130 321H493m-10 -7l10 7 -10 7" stroke="#f7c373" stroke-width="2.5" fill="none" />
+<text x="311.5" y="309" text-anchor="middle" font-size="20" font-weight="400" fill="#f7c373">Return local signature</text>
+<path d="M493 373H866m-10 -7l10 7 -10 7" stroke="#fff6df" stroke-width="2.5" fill="none" />
+<text x="679.5" y="361" text-anchor="middle" font-size="20" font-weight="400" fill="#fff6df">Check chain 56 and pin block</text>
+<path d="M493 429H866m-10 -7l10 7 -10 7" stroke="#fff6df" stroke-width="2.5" fill="none" />
+<text x="679.5" y="417" text-anchor="middle" font-size="20" font-weight="400" fill="#fff6df">Original and changed signature</text>
+<path d="M866 477H493m10 -7l-10 7 10 7" stroke="#f7c373" stroke-width="2.5" fill="none" />
+<text x="679.5" y="465" text-anchor="middle" font-size="20" font-weight="400" fill="#f7c373">Require results 1 and 0</text>
+<path d="M493 514H130m10 -7l-10 7 10 7" stroke="#f7c373" stroke-width="2.5" fill="none" />
+<text x="311.5" y="502" text-anchor="middle" font-size="20" font-weight="400" fill="#f7c373">Recheck event and issue receipt</text>
+</g>
+</svg>
