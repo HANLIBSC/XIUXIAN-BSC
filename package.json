@@ -1,0 +1,28 @@
+{
+  "name": "wenshan-56",
+  "type": "module",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/seal65.mjs && node tests/cargo.mjs && node tests/archives.mjs && node tests/journey.mjs && node tests/pilots.mjs && node tests/works.mjs && node tests/plane-art.mjs && node tests/horizon.mjs && node tests/courtspace.mjs && node tests/skyline.mjs && node tests/hamlets.mjs && node tests/arrivals.mjs && node tests/sound.mjs && node tests/acoustics.mjs && node dev/expanse/check.mjs && node tests/sim.mjs && node tests/wild.mjs && node tests/sects.mjs && node tests/war.mjs && node tests/order.mjs && node tests/path.mjs && node tests/reaches.mjs && node tests/geometry.mjs && node tests/rider.mjs && node tests/retinue.mjs && node tests/choreography.mjs && node tests/stance.mjs && node tests/streamers.mjs && node tests/farcast.mjs && node tests/duels.mjs && node tests/martial.mjs && node tests/war-motion.mjs && node tests/stone-seams.cjs && node tests/imperial.mjs && node dev/world/check.mjs && node tests/artifacts.mjs && node dev/weather/climate.mjs && node dev/relic/probe.mjs && node tests/halls.mjs && node tests/stability.mjs && node dev/inner/collision.mjs && node dev/walk/check.mjs && node dev/walk/castcheck.mjs && node dev/rites/check.mjs && node dev/rites/shared.mjs && node tests/lighting.mjs && node tests/annals.mjs && node tests/letters.mjs && node tests/geomorph.mjs && node tests/titan.mjs && node tests/watershed.mjs",
+    "start": "node server.mjs",
+    "cast": "node art/export.mjs",
+    "models": "node art/models.mjs",
+    "verify": "node dev/receipt/verify.mjs",
+    "release": "node build.mjs --runtime"
+  },
+  "dependencies": {
+    "@noble/post-quantum": "0.8.1",
+    "three": "0.187.0",
+    "three-mesh-bvh": "0.9.18"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.2.0",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "^4.2.0",
+    "esbuild": "0.28.2",
+    "meshoptimizer": "^1.3.0",
+    "sharp": "0.35.6"
+  }
+}

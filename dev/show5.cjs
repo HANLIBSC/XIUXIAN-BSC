@@ -1,0 +1,25 @@
+module.exports=async(p,snap)=>{
+ require('fs').mkdirSync('dev/show5',{recursive:true})
+ const key=a=>p.keyboard.press(a),wait=n=>p.waitForTimeout(n)
+ const shot=async a=>{await p.screenshot({path:'dev/show5/'+a+'.png'});console.log('Captured',a)}
+ const action=a=>p.locator('dialog [data-go="'+a+'"]').click({timeout:3500})
+ const arrive=async()=>{await p.locator('#action [data-go=interact]').waitFor({timeout:19500});await wait(600);await key('e');await wait(900)}
+ await wait(900);await shot('entrance')
+ await key('Enter');await p.locator('#stats').waitFor({timeout:5500})
+ await wait(1100);await shot('river')
+ await key('v');await key('v');await wait(820);await shot('portrait')
+ await p.mouse.move(724,537);await p.mouse.down();await p.mouse.move(678,533,{steps:10});await p.mouse.up();await wait(460);await shot('side')
+ await key('v'); await wait(550);await key('f')
+ await wait(840);await shot('flight');await wait(860);await shot('approach')
+ await arrive();await p.mouse.move(50,955);await shot('port')
+ await action('role0');await p.mouse.move(50,955);await wait(1190);await shot('gold')
+ await key('Escape');await key('m');await action('to1');await arrive()
+ await action('repair');await p.locator('[data-go=lift]').waitFor({timeout:3500});await action('lift')
+ await wait(2650);await shot('temple')
+ await p.mouse.move(720,530);await p.mouse.wheel(0,640);await wait(660);await shot('steps')
+ await p.keyboard.down('s');await p.keyboard.down('Space');await wait(316);await p.keyboard.up('Space');await wait(364);await p.keyboard.up('s');await wait(900);await shot('isle')
+ await p.mouse.move(720,530);await p.mouse.down();await p.mouse.move(720,512,{steps:7});await p.mouse.up();await wait(550);await shot('isleUp')
+ await p.keyboard.down('s');await p.keyboard.down('Space');await wait(760);await p.keyboard.up('s');await p.keyboard.up('Space');await wait(850)
+ await p.mouse.move(762,420);await p.mouse.down(); await p.mouse.move(762,464,{steps:8});await p.mouse.up();await wait(700);await shot('cliff')
+ await p.mouse.move(720,485);await p.mouse.down();await p.mouse.move(316,542,{steps:20});await p.mouse.up();await wait(760);await shot('height')
+}

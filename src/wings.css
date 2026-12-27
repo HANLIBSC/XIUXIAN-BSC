@@ -1,0 +1,216 @@
+.visits{display:flex;gap:17px;white-space:nowrap}
+.visits .visit{letter-spacing:.14em;font-size:15px;padding:5px 3px}
+.visits .visit:after{display:none}
+.visits .visit:first-child:before{display:none}
+.tourLinks{gap:clamp(9px,1.06vw,22px)}
+.tourLinks button{gap:6px;white-space:nowrap}
+.tourLinks #showCourts{color:var(--gold);margin-right:5px}
+#hintCourt{position:absolute;bottom:81px;left:50%;transform:translateX(-50%);padding:9px 42px;min-width:200px;font-size:17px;color:#ffde99;letter-spacing:.12em;background:linear-gradient(90deg,transparent,#101b20b8 15% 85%,transparent);text-shadow:0 1px 4px black}
+#hintCourt:before,#hintCourt:after{content:'';width:5px;height:5px;margin:0 6px;border:1px solid;transform:rotate(45deg)}
+#hintCourt:disabled{opacity:1;pointer-events:none;color:#fff0cf}
+#hintCourt[hidden],.courtList [hidden]{display:none}
+#bar{gap:clamp(12px,1.3vw,22px)}
+.directory{width:min(1168px,95vw);padding:28px 38px 32px;border:1px solid #c2a3658f;box-shadow:0 15px 100px #09111dde,inset 0 0 0 5px #07181c,inset 0 0 0 6px #dbb56d47;background:radial-gradient(ellipse at 70% 10%,#27515466,transparent 68%),linear-gradient(152deg,#10282b,#0a191ef7 60%,#18292dfd)}
+.directory header{justify-content:start;gap:3vw;border:none;padding:0}
+.directory header>button{margin-left:auto}
+.directory header small{letter-spacing:.24em;color:#d7b879}
+.directory h2{font:36px/1.5 Brush,var(--song);letter-spacing:.21em}
+.inscribe{font:14px/1.8 var(--song);color:#c7ccbf;letter-spacing:.1em;border-left:1px solid var(--line);padding-left:2.5vw}
+.directory nav{display:flex;gap:32px;border-bottom:1px solid var(--line);margin:10px 0 4px}
+.directory nav button{border-bottom:2px solid transparent;font-size:16px;padding:8px 3px;letter-spacing:.21em;color:#ccd4c8}
+.directory nav [aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+.courtList{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 12px}
+.courtList button{padding:clamp(7px,1.39vh,16px) 6px;justify-content:flex-start;gap:11px;text-align:left;border-bottom:1px solid #baa16d30;white-space:nowrap}
+.courtList button:hover,.courtList button:focus-visible{background:#eed08b0f}
+.courtList button strong,.courtList button small{display:block}
+.courtList strong{font:17px/1.65 var(--song);letter-spacing:.12em}
+.courtList small{font:12px/1.62 -apple-system,"PingFang SC",sans-serif;color:#a7bcb5}
+.courtList i{font:18px/1.3 Brush,var(--song);text-align:center;border:1px solid currentColor;outline:1px solid;outline-offset:2px;width:23px;color:var(--tone);border-radius:1px}
+.courtList [data-type="0"]{--tone:#eab769}
+.courtList [data-type="1"]{--tone:#9bcbae}
+.courtList [data-type="2"]{--tone:#df865d}
+.courtList [data-type="3"]{--tone:#e59283}
+.courtList [data-type="4"]{--tone:#b6a7e1}
+.courtList [data-type="5"]{--tone:#7cbdd7}
+@media(max-height:840px){
+ .directory{padding:19px 28px 22px;max-height:95vh}
+ .directory nav{margin-top:2px}
+ .directory h2{font-size:30px}
+ .courtList button{padding-block:clamp(5px,1.06vh,9px)}
+}
+@media(max-width:1240px){
+ .tourLinks,.tourKeys{font-size:13px}
+ .tourHead small{display:none}
+ .tourLinks button{gap:4px}
+ .courtList{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:1050px){
+ .tourLinks [data-route] kbd{display:none}
+ .tourLinks{gap:15px}
+ .tourKeys span{max-width:68%}
+ .courtList{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+
+/* 山海志 */
+dialog.almanac{width:min(1000px,92vw);padding:22px 27px;background:radial-gradient(ellipse at 28% 40%,#1c3e3e,#0c232a 77%);border-color:#bd9b67}
+.almanac header>div:first-child{min-width:320px}
+.almanac .portNote{text-align:right;color:var(--dim);margin-left:auto;font-size:14px}
+.almanac .round{font:28px/1 -apple-system}
+.book{display:grid;grid-template-columns:184px 1fr;gap:24px;margin:20px auto 16px}
+.routes{border-right:1px solid var(--line);padding-right:11px;max-height:468px;overflow:auto}
+.routes button{display:flex;justify-content:flex-start;gap:13px;min-height:72px;width:100%;text-align:left;border-bottom:1px solid var(--line);letter-spacing:.09em}
+.routes button[aria-pressed=true]{color:var(--gold);background:linear-gradient(90deg,#bb884524,transparent)}
+.routes i{color:var(--gold);display:grid;place-items:center;width:27px;height:27px;border:1px solid #d8b47896;font-size:14px;padding-left:1px}
+.routes [aria-pressed=true] i{background:#953e27;color:#fff2d4}
+.book small{display:block;color:var(--dim);font:13px/1.6 -apple-system,"PingFang SC",sans-serif;letter-spacing:.02em}
+.sheet{display:grid;grid-template-columns:minmax(280px,1fr) minmax(255px,.93fr);gap:18px 24px}
+.relief{position:relative;align-self:start;isolation:isolate;box-shadow:0 0 0 1px #b49b67,0 8px 28px #0416168a}
+.relief canvas{display:block;width:100%;height:auto}
+.relief b,.relief small{position:absolute;color:var(--ivory);z-index:1;text-shadow:0 2px 4px black}
+.relief b{right:15px;top:12px;border-top:2px solid var(--ivory);font-weight:400}
+.relief small{left:16px;bottom:9px;letter-spacing:.12em}
+.relief:after{content:"";position:absolute;inset:0;box-shadow:inset 0 -55px 46px -28px #001d25bd,inset 0 0 28px #00171777;outline:1px solid #fee8be80;outline-offset:-5px}
+.readingNote strong{font:38px/1.38 var(--song);letter-spacing:.12em}
+.readingNote dl{margin:12px auto 17px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px 14px}
+.readingNote dl div{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:4px}
+.readingNote dt,.chronicle time,.chartFoot{color:var(--dim);font-size:14px}
+.readingNote dd{margin:0;color:var(--ivory);font:17px/1.4 Georgia,serif}
+.embark{background:#eed7a2;color:#1c3632;width:100%;height:42px;letter-spacing:.09em}
+.embark:hover:not(:disabled){color:#122023;background:#ffeac1}
+.readingNote small{margin:9px 0;text-align:center}
+.tend{display:flex;gap:14px}
+.tend button{flex:1;font-size:14px;height:36px;border:1px solid #ddbb829c}
+.chronicle{grid-column:1/-1;border-top:1px solid var(--line);padding-top:11px;font-size:15px;line-height:1.8;min-height:108px}
+.chronicle time{display:inline-block;min-width:100px;font-family:var(--song)}
+.chartFoot{border-top:1px solid var(--line);padding-top:13px;text-align:center;color:var(--gold)}
+@media(max-height:800px){dialog.almanac{padding:16px 22px}.book{margin:12px auto}.sheet{gap:11px 22px}.chronicle{min-height:80px}.routes{max-height:428px}}
+
+
+/* 宗门 · 疆域 */
+.courtTab{min-height:36px;white-space:nowrap;letter-spacing:.065em;border-bottom:1px solid var(--line);font-size:15px}
+.courtTab kbd{font:13px/1.45 -apple-system,sans-serif}
+.almanac .portNote{max-width:350px}
+.almanac .tend{gap:6px}
+.almanac .tend button{min-width:72px;white-space:nowrap}
+.almanac .tend button:last-child{flex:.76}
+.almanac .readingNote{font-size:15px}
+dialog.dynasty{width:min(1190px,94vw);padding:24px 29px 18px;background:linear-gradient(125deg,#11373b,#0b242a 70%,#102e2e);border-color:#bc9c62;overflow:auto;overscroll-behavior:contain}
+.dynasty header{padding-bottom:14px}
+.dynasty header>div:first-child{min-width:217px}
+.dynasty .round{font:27px/1 -apple-system}
+.warNews,.warHint,.mapKeys,.inspect,.mapTabs,.courtScroll{font:14px/1.65 -apple-system,"PingFang SC",sans-serif;color:var(--dim)}
+.warNews{margin-left:auto;color:#e4dabe}
+.simulate{color:var(--gold);background:#b7863b20;border:1px solid #e0c68473;padding:6px 14px}
+.atlasBody{display:grid;grid-template-columns:minmax(0,1fr) clamp(295px,28vw,348px);gap:24px;margin:18px 0 14px}
+.atlasBody>section{display:flex;flex-direction:column;min-width:0}
+.warMap{position:relative;isolation:isolate;overflow:hidden;border:1px solid #c2a16c96;box-shadow:0 8px 24px #00111433}
+.dominion{display:block;width:100%;height:auto;cursor:default}
+.dominion text{font-family:var(--song);font-weight:600;text-anchor:middle;text-shadow:0 1px 3px #092525,0 1px 6px #081e1d}
+.dominion .courtLabel{fill:#edca91;font-size:13px;letter-spacing:.16em}
+.dominion [data-pin]{cursor:pointer;outline:none}
+.dominion [data-pin]:is(:hover,:focus-visible)>rect{stroke:var(--gold);stroke-width:1.73;fill:#fff0ae1e}
+.mapScale{position:absolute;bottom:12px;right:12px;display:flex;align-items:center;background:#0b242ae6;font-size:14px;border:1px solid var(--line);color:var(--ivory)}
+.mapScale button{height:31px;min-width:32px;padding:0 10px}
+.mapScale button+button{border-left:1px solid var(--line)}
+.mapKeys{text-align:center;font-size:13px;line-height:1.6;margin:10px 0}
+.pastTimes,.mapTabs,.leader,.dynOwner{display:flex;align-items:center}
+.pastTimes{margin-top:auto;gap:4px}
+.pastTimes button{position:relative;font:13px/1.8 -apple-system,"PingFang SC",sans-serif;color:var(--dim);padding:9px 0 0;flex:1;min-width:0;white-space:nowrap;border-top:1px solid var(--line)}
+.pastTimes button:before{content:"";position:absolute;top:-3px;width:5px;height:5px;transform:rotate(45deg);background:#877e62}
+.pastTimes button[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+.pastTimes button[aria-pressed=true]:before{background:var(--gold);box-shadow:0 0 9px #f4db9e99}
+.atlasBody aside{display:flex;flex-direction:column;gap:12px;min-width:0;min-height:0;contain:size}
+.inspect{line-height:1.84}
+.dynOwner{gap:15px;margin:2px 0 10px;color:#f4ebca}
+.dynOwner i{font:28px var(--song);display:grid;place-items:center;width:47px;height:53px;color:var(--banner);border:1px solid currentColor;outline:1px solid currentColor;outline-offset:-5px;transform:rotate(-3deg)}
+.dynOwner strong{display:block;color:var(--ivory);letter-spacing:.12em;font:600 27px/1.3 var(--song)}
+.dynOwner small{font-size:13px;color:var(--dim)}
+.inspect .embark{margin-top:12px;height:38px;font-family:var(--song);font-size:16px}
+.mapTabs{border-bottom:1px solid var(--line);gap:14px}
+.mapTabs button{padding:8px 2px;flex:1;border-bottom:2px solid transparent}
+.mapTabs button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+.courtScroll{flex:1 1 0;contain:size;height:0;min-height:90px;overflow-y:auto;overscroll-behavior:contain;scrollbar-color:#99845a66 transparent}
+.courtScroll button{display:flex;width:100%;padding:9px 5px;gap:6px;text-align:left;border-bottom:1px solid #d9b77326}
+.courtScroll button:is(:hover,[aria-pressed=true]){background:#e8c98310;color:var(--gold)}
+.leader{justify-content:space-between;font-size:13px}
+.leader b{font:600 16px/1.55 var(--song);margin-right:auto;padding-left:4px}
+.leader i{width:7px;height:10px}
+.incident{align-items:flex-start;flex-direction:column}
+.incident small{color:var(--gold)}
+.warHint{text-align:center;border-top:1px solid var(--line);padding-top:12px;letter-spacing:.05em}
+#bar .wars{color:var(--gold)}
+@media(max-height:800px){dialog.dynasty{padding:14px 22px}.dynasty header{padding-bottom:8px}.atlasBody{gap:18px;margin:12px 0}.mapKeys{margin:6px auto}.warHint{padding-top:8px}.dynasty .dominion{max-height:52vh}.warMap{background:#102a30}.courtScroll{min-height:74px}.dynOwner{margin-bottom:4px}.inspect{line-height:1.61}}
+@media(max-width:1160px){.warNews{max-width:260px;font-size:13px}.atlasBody{gap:16px}.pastTimes button{font-size:11px}.mapKeys{font-size:12px}#bar{gap:9px}}
+@media(prefers-reduced-motion:reduce){dialog.dynasty[open],dialog.almanac[open]{animation:none}.dynasty button{transition:none}}
+
+/* The two command lines leave the reticle and the player's blade clear. */
+#warfront{position:absolute;inset:0;--sunward:#ffc196;--moonside:#92f4ff;text-shadow:0 1px 4px #050e10,0 1px 10px #0a171a}
+#warfront [hidden],#warfront.resolved :is(.fieldKeys,.warScore),.inBattle :is(#op,#ready){display:none}
+.warScore,.fieldKeys,.warEnd{position:absolute;left:50%;transform:translateX(-50%);text-align:center;white-space:nowrap}
+.warScore{top:11px;display:grid;grid-template-columns:1fr 118px 1fr;align-items:center;gap:15px;padding:10px 46px 17px;width:min(600px,48vw);background:linear-gradient(90deg,transparent,#061921cc 18% 82%,transparent)}
+.warClock strong{font:600 17px/1.7 var(--song);letter-spacing:.04em}
+.warClock em{display:flex;justify-content:center;align-items:center;gap:7px;color:var(--gold);font:600 17px/1.5 -apple-system,sans-serif}
+.warClock svg{width:16px;height:16px}
+.force b{font:600 clamp(17px,1.35vw,22px)/1.5 var(--song);letter-spacing:.065em}
+.force div{display:flex;justify-content:space-between;align-items:baseline;gap:9px}
+.force.wing0{color:var(--sunward);text-align:right}
+.force.wing1{color:var(--moonside);text-align:left}
+.force.wing1 div{flex-direction:row-reverse}
+.force small,.force span,.warCue{font:14px/1.6 -apple-system,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+.force small{color:#fff3da}
+.battleMeter{position:absolute;left:10%;right:10%;bottom:10px;height:3px;background:#57def1;box-shadow:0 1px 4px #081d24}
+.battleMeter i{position:relative;display:block;height:3px;width:50%;background:#f58553;transition:width .5s}
+.battleMeter i:after{content:'';position:absolute;right:-3px;top:-2px;width:7px;height:7px;background:#fff1bc;transform:rotate(45deg)}
+.fieldKeys{bottom:96px;background:linear-gradient(90deg,transparent,#081923df 21% 79%,transparent);padding:7px 65px}
+.warAct{display:flex;gap:14px;justify-content:center}
+.warAct button{min-width:143px;border:1px solid currentColor;box-shadow:inset 0 0 0 3px #07181899;font-size:16px;letter-spacing:.08em;padding:7px 15px;background:#452819e6;color:var(--sunward)}
+.warAct button[data-war=defend],.warAct button[data-war=ward]{color:var(--moonside);background:#0b3745f0}
+.warAct button:hover:not(:disabled){color:#fffce2;background:#335149}
+.warAct kbd{font:600 14px -apple-system,sans-serif;border:0;background:none;box-shadow:none;width:auto;height:auto;color:inherit}
+.warCue{margin-top:5px;color:#fff7da}
+.warEnd:not(:empty){top:107px;padding:8px 42px;color:var(--gold);background:linear-gradient(90deg,transparent,#081b24dc 12% 88%,transparent);font-size:18px}
+.tour .warScore{top:75px}
+.tour .fieldKeys{bottom:64px}
+#bar .wars[data-count]:not([data-count=""]):after{content:attr(data-count);background:#9a3419;color:#fff3cd;min-width:19px;padding:0 4px;font:13px/19px -apple-system,sans-serif;border-radius:2px}
+.incident small.liveWar,.mapTabs button[data-list=field]{color:#ffbf8a}
+.mapTabs button[data-list=field][aria-pressed=true]{color:var(--gold)}
+.dynasty .mapTabs{gap:0;justify-content:space-between}
+.dynasty .mapTabs button{flex:0 1 auto;padding:6px}
+@media(max-width:1280px){.warScore{padding:6px 25px 16px;gap:6px;grid-template-columns:1fr 108px 1fr;width:46vw}.force span,.force small{font-size:12px}.force b{font-size:16px}.warClock strong{font-size:15px}.inBattle #bar{gap:8px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){.battleMeter i{transition:none}}
+
+
+.play .inBattle .traits{width:clamp(170px,15vw,244px)}
+.play .inBattle .corner{gap:8px}
+.play .inBattle .warScore{width:min(574px,44vw);padding-inline:38px}
+@media(max-width:1240px){
+ .play .inBattle .corner{gap:6px}
+ .play .inBattle .corner .badge{padding:0 8px;min-width:36px}
+ .play .inBattle .corner .round{min-width:36px;width:36px;height:36px}
+ .play .inBattle .warScore{padding-inline:20px}
+ .play .inBattle #stats{gap:10px}
+}
+@media(max-width:1110px){.play .inBattle .corner .badge span{display:none}.play .inBattle #stats .traits{width:150px}.play .inBattle #stats .line{font-size:11px}.play .inBattle .warScore{width:46vw}.play .inBattle #bar{gap:5px}}
+
+.play .inBattle .corner .badge span{display:none}
+.play .inBattle .corner .badge{min-width:43px;padding:0 10px}
+@media(max-width:1150px){.visits{gap:12px}.visits .visit{font-size:14px}}
+
+.title #cover{left:max(18.8%,235px)}
+
+.almanac.atlasScenic .routes{max-height:none;display:grid;grid-template-rows:repeat(11,1fr)}
+.atlasScenic .routes button{min-height:34px;padding:4px 6px;gap:9px;letter-spacing:.03em;font-size:16px}
+.atlasScenic .routes i{width:22px;height:22px;font-style:normal;font-size:12px}
+.atlasScenic .routes small{margin-left:auto;font-variant-numeric:tabular-nums}
+.atlasScenic .routes [aria-pressed=true] small{color:var(--gold)}
+.geoview{display:grid;grid-template-rows:1fr auto;gap:15px;min-width:0}
+.geoview figure{margin:0;position:relative;min-height:clamp(300px,43vh,386px);isolation:isolate;outline:1px solid var(--line);overflow:hidden}
+.geoview img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.geoview figcaption{position:absolute;inset:auto 0 0;padding:60px 24px 17px;background:linear-gradient(transparent,#041922e3);color:#fff5d5;text-shadow:0 1px 6px #00151c}
+.geoview figcaption div{display:flex;gap:18px;font-size:14px}
+.geoview figcaption h3{font-size:29px;margin:0 0 4px;letter-spacing:.1em}
+.geoview section{display:flex;align-items:center;gap:21px}
+.geoview p{margin:0;line-height:1.8;font-size:15px;text-wrap:pretty}
+.geoview button{white-space:nowrap;margin-left:auto;background:linear-gradient(120deg,#f3dfaf,#ccab6b);color:#103033;letter-spacing:.12em;padding:12px 24px;font-weight:600}
+.geoview button:hover{filter:brightness(1.1)}

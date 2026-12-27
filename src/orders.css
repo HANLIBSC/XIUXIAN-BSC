@@ -1,0 +1,61 @@
+.orders{padding:0;width:min(895px,91vw);border:1px solid #a28853;box-shadow:0 29px 85px #061517af;background:linear-gradient(128deg,#183e40,#102a30 58%,#0b2128)}
+.ordShell{display:grid;grid-template-columns:28% 72%;min-height:min(525px,80vh)}
+.orders aside{position:relative;overflow:hidden;background:linear-gradient(#0b2129,#255958);padding:41px 14px 0;text-align:center;border-right:1px solid var(--line)}
+.orders aside .abbey{position:absolute;left:0;bottom:0;width:100%;height:auto}
+.orders aside div{position:absolute;bottom:21px;left:0;right:0;font-size:14px;letter-spacing:.09em;color:#f2d489}
+.orders aside h2{font:38px/1.18 Brush,var(--song);letter-spacing:.04em;margin:22px 0 12px;text-shadow:0 2px 8px #081518}
+.orders section{display:flex;flex-direction:column;padding:22px 32px 18px;min-width:0}
+.orders header{justify-content:flex-start;gap:26px;padding:0}
+.orders header button{position:relative;height:48px;font-size:17px}
+.orders header .active{color:var(--gold)}
+.orders header .active:after{content:"";position:absolute;bottom:-1px;height:2px;left:-2px;right:-2px;background:#ecbf79}
+.orders header .exit{font-size:13px;margin-left:auto;color:var(--dim)}
+.orders small,.ordRow span,.ordFoot span,.ordBottom{font:13px/1.7 -apple-system,"PingFang SC",sans-serif;letter-spacing:.03em;color:var(--dim)}
+.orders aside small{color:var(--gold);letter-spacing:.18em}
+.orders aside p{margin:0;letter-spacing:.09em;color:var(--ivory)}
+.ordBody{flex:1;display:flex;flex-direction:column;padding:7px 0 18px;gap:12px;min-height:338px}
+.ordBody p{line-height:1.95;color:#eee7ce}
+.ordList{overflow:auto;max-height:min(364px,48vh);scrollbar-width:thin;scrollbar-color:#e3cc9344 transparent;padding-right:5px}
+.ordRow,.ordResources,.train,.ordFoot,.ordRanks,.ordBottom,.orders label,.ordEvent{display:flex;align-items:center;gap:18px}
+.ordRow{padding:15px 0;border-bottom:1px solid #b8c8a626}
+.ordRow div{flex:1}
+.ordRow small{display:block}
+.ordRow b{font:600 19px var(--song);letter-spacing:.1em}
+.ordRow i{width:35px;height:46px;display:grid;place-items:center;font:21px Brush;color:#10282c;background:var(--dye);clip-path:polygon(0 0,100% 0,100% 100%,50% 87%,0 100%)}
+.ordRow button,.train button,.ordFoot button,.ordText button{padding:7px 17px;border:1px solid #ddba79a1;color:var(--gold);border-radius:2px}
+.ordRow button:hover,.orders button.prime{background:#ecc885;color:#1b2827;border-color:#f5d188;font-weight:700}
+.orders button.prime:hover{background:#ffe4a8;color:#121a1d}
+.ordForm{display:grid;gap:14px;padding-top:15px}
+.orders input,.orders select{flex:1;margin:0;width:auto;min-width:0;max-width:100%;border:1px solid #c9b67766;background:#081c20aa;color:var(--ivory);font:16px/1.6 var(--song);padding:8px 12px;border-radius:2px;accent-color:var(--gold)}
+.orders select{height:43px;cursor:pointer}
+.orders input[type=range]{cursor:pointer}
+.orders label{flex:1;font-weight:500;color:var(--dim)}
+.ordFoot,.ordResources,.ordBottom,.ordRanks{justify-content:space-between}
+.ordFoot{margin-top:auto}
+.ordResources{padding:12px 0;border-bottom:1px solid var(--line)}
+.ordResources b,.ordText h2,#ordCount{color:var(--gold);font-weight:500}
+.ordList.roster{max-height:min(178px,24vh);display:grid;grid-template-columns:1fr 1fr;align-content:start;column-gap:24px}
+.ordList.roster div,.ordEvent{padding:6px 0;display:flex;justify-content:space-between;border-bottom:1px solid #b8c8a623}
+.ordList.roster span{color:#b0c9c3;font-size:13px}
+.ordEvent{padding:14px 0;justify-content:flex-start}
+.ordEvent small{min-width:75px;color:#dbbd83}
+.ordRanks{margin:10px 0 5px;gap:2px}
+.ordRanks span{flex:1;text-align:center;color:#93aaa9;line-height:3;border-bottom:3px solid #637f7a}
+.ordRanks .now,.ordRanks .done{color:var(--gold);border-color:var(--gold)}
+.ordRanks .done{color:var(--jade);border-color:#629b90}
+.ordText{padding:8px 0}
+.ordText h2{margin:8px 0}
+.ordBottom{padding-top:12px;border-top:1px solid var(--line)}
+.ordBottom span{margin-right:auto;color:#ffdc91;overflow-wrap:anywhere}
+.ordBottom button{flex:none;color:#c1d6cd}
+.ordBottom button.danger{color:#ff9c72}
+#schoolSign,#decree{position:absolute;text-shadow:0 1px 5px black,0 2px 12px #071c20}
+#schoolSign{top:109px;left:var(--pad);padding:5px 15px 5px 3px;color:#fff1c7;background:linear-gradient(90deg,#11272b94,#11272b65,transparent)}
+.play #report{top:157px}
+#decree{top:25px;left:50%;transform:translateX(-50%);text-align:center;color:#ffe7ae;letter-spacing:.045em;background:linear-gradient(90deg,transparent,#081f25bc 25% 75%,transparent);padding:9px 60px;white-space:nowrap}
+#decree:empty,.inBattle #decree{display:none}
+#decree b{font-size:20px;font-weight:600}
+#decree button{display:flex;margin:4px auto 0;font-size:14px;color:#fffcdf}
+#decree button:hover{color:var(--gold)}
+@media(max-height:745px){.orders section{padding:13px 22px}.ordList{max-height:47vh}.ordList.roster{max-height:21vh}.orders aside{padding-top:25px}.ordRow{padding:11px 0}.orders aside .abbey{bottom:-16px}}
+

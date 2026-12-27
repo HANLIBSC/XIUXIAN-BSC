@@ -1,0 +1,11 @@
+{
+  "source": "Meshy 7.5 private, original concept",
+  "sha256": "a241f9a50e18c250693319df39f3704aadf5f3fa8917c4b205a04573eebfff79",
+  "triangles": 1965304,
+  "texture": 1536,
+  "gameLODs": [
+    24750,
+    3266
+  ],
+  "validatedBytes": 1835248
+}

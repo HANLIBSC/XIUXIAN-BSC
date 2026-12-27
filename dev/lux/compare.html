@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN" data-type="software">
+<meta charset="utf-8">
+<meta name="page-type" content="software">
+<meta name="site-kind" content="gaming">
+<title>问山 · 光影对照</title>
+<meta name="description" content="在相同时辰和机位查看问山的八组游戏实机画面。">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--paper:#f5ead0;--gold:#edc687;--ink:#121618;--muted:#b2b6b7;--song:"Songti SC","STSong","Noto Serif CJK SC",serif}
+body{background:var(--ink);color:var(--paper);margin:0;font:14px/1.5 system-ui,"PingFang SC",sans-serif;min-width:996px;display:grid;min-height:100vh;place-items:center}
+main{width:min(96vw,calc((100vh - 126px)*1.6363636),1440px);min-width:952px}
+header,footer,nav,.bar,.actions{display:flex;align-items:center}
+header,footer{justify-content:space-between}
+header{height:66px}
+h1{display:flex;align-items:center;font:700 29px var(--song);margin:0;letter-spacing:.11em}
+h1 span{font:500 15px var(--song);letter-spacing:.13em;border-left:1px solid #837761;margin-left:12px;padding-left:15px}
+button{border:0;background:none;color:var(--muted);cursor:pointer;font:inherit;transition:color .18s,transform .18s,background .18s}
+button:hover{color:var(--paper);transform:translateY(-1px)}
+button:active{transform:translateY(1px)}
+button:focus-visible,.skip:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+nav{gap:clamp(13px,1.52vw,32px)}
+nav button{position:relative;font-family:var(--song);font-size:16px;font-weight:600;letter-spacing:.05em;padding:10px 0}
+nav button:after{content:"";position:absolute;left:0;right:0;bottom:1px;height:2px;background:var(--gold);transform:scaleX(0);transition:transform .2s}
+nav button[aria-pressed=true]{color:var(--gold)}
+nav button[aria-pressed=true]:after,nav button:hover:after{transform:scaleX(1)}
+#stage{position:relative;aspect-ratio:18/11;overflow:hidden;background:#1b2023;--at:38%;--origin:50% 50%;--scale:1;isolation:isolate}
+#stage:has(:focus-visible){outline:2px solid var(--gold);outline-offset:3px}
+#stage img,.plane{position:absolute;inset:0;width:100%;height:100%}
+#stage img{transform-origin:var(--origin);transform:scale(var(--scale));user-select:none}
+#left{clip-path:inset(0 calc(100% - var(--at)) 0 0)}
+#divider{position:absolute;left:var(--at);inset-block:0;width:2px;transform:translateX(-1px);background:#fff4d8;box-shadow:0 0 5px #0007}
+#divider:after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:100%;border:1px solid #ffebc8;background:#15191deb;box-shadow:0 2px 12px #0004;transition:background .16s}
+#stage:hover #divider:after{background:#713725}
+#divider:before{content:"";z-index:1;position:absolute;left:-6px;top:calc(50% - 6px);width:10px;height:12px;border-inline:2px solid #ffedcd;background:linear-gradient(90deg, transparent 4px,#ffedcd 4px 6px,transparent 6px)}
+#handle{appearance:none;position:absolute;inset:0;opacity:0;cursor:ew-resize;width:100%;height:100%;margin:0}
+#handle::-webkit-slider-thumb{appearance:none;width:1px;height:100%}
+#stage small{position:absolute;top:16px;padding:6px 13px;color:white;letter-spacing:.12em;font:500 13px system-ui;background:#0a1014cb}
+#before{left:16px}#after{right:16px}
+footer{height:60px;color:var(--muted);font-size:13px}
+.bar{gap:14px}
+.actions{border:1px solid #41494a;padding:2px;border-radius:5px}
+.actions button{padding:5px 18px;border-radius:3px}
+.actions [aria-pressed=true]{background:#fae3ba;color:#282522;font-weight:600}
+#zoom{padding:8px;color:var(--gold)}
+#resolution{font:12px ui-monospace,monospace;color:#a9b0b3;letter-spacing:.05em}
+.skip{position:fixed;top:-60px;left:12px;background:var(--ink);color:white;padding:6px;z-index:3}
+.skip:focus{top:10px}
+@media(prefers-reduced-motion:no-preference){
+ [data-enter]{animation:enter .36s ease-out both}
+ @keyframes enter{from{opacity:.65;transform:translateY(4px)}}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<a class="skip" href="#handle">直接对照</a>
+<main data-enter>
+<header><h1>问山<span>光影对照</span></h1><nav aria-label="选择实机场景"></nav></header>
+<div id="stage">
+<div class="plane" id="right"></div><div class="plane" id="left"></div>
+<small id="before">更新前</small><small id="after">更新后</small>
+<div id="divider"></div>
+<input type="range" id="handle" min="0" max="100" value="38" aria-label="调整更新前画面所占宽度">
+</div>
+<footer>
+<div class="bar"><span id="resolution">1440 × 880</span><span>拖动分界线对照　·　双击局部放大</span></div>
+<div class="bar"><button id="zoom">放大两倍</button><div class="actions" role="group" aria-label="显示版本">
+<button data-show="100">更新前</button><button data-show="50">对照</button><button data-show="0">更新后</button>
+</div></div>
+</footer>
+</main>
+<script>
+const node=id=>document.getElementById(id), stage=node('stage'),handle=node('handle')
+let request=0,zoomed=false
+function split(value){
+ const percent=handle.value=Number(value)
+ handle.setAttribute('aria-valuetext','更新前占'+percent+'%')
+ stage.style.setProperty('--at',percent+'%')
+ node('before').hidden=percent<11
+ node('after').hidden=percent>89
+ node('divider').hidden=percent===0||percent===100
+ for(const el of document.querySelectorAll('[data-show]'))
+   el.setAttribute('aria-pressed',Number(el.dataset.show)===(percent===0||percent===100?percent:50))
+}
+function zoom(x=.5,y=.5){
+ zoomed=!zoomed
+ stage.style.setProperty('--scale',zoomed?2:1)
+ stage.style.setProperty('--origin',100*x+'% '+100*y+'%')
+ node('zoom').textContent=zoomed?'还原全景':'放大两倍'
+}
+node('zoom').onclick=()=>zoom()
+handle.ondblclick=e=>{
+ const r=stage.getBoundingClientRect()
+ zoom((e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)
+}
+handle.oninput=()=>split(handle.value)
+document.querySelectorAll('[data-show]').forEach(el=>el.onclick=()=>split(el.dataset.show))
+split(38)
+function select(key,label,oldSrc,newSrc){
+ const opt=document.createElement('button')
+ opt.innerText=label
+ opt.id=key
+ document.querySelector('nav').append(opt)
+ opt.onclick=async()=>{
+   const turn=++request
+   const a=new Image(),b=new Image()
+   a.alt=label+'更新前'; b.alt=label+'更新后'
+   a.src=oldSrc;b.src=newSrc
+   await Promise.all([a.decode(),b.decode()])
+   if(request!==turn)return
+   node('left').replaceChildren(a);node('right').replaceChildren(b)
+   if(zoomed)zoom()
+   for(const el of document.querySelectorAll('nav button'))el.setAttribute('aria-pressed',opt===el)
+ }
+}
+document.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey)return
+ if(e.key==='Escape'&&zoomed)zoom()
+ if(/^[1-8]$/.test(e.key))document.querySelectorAll('nav button')[Number(e.key)-1].click()
+})
+// INSERT FRAMES
+document.querySelector('nav button').click()
+</script></html>

@@ -1,0 +1,43 @@
+const assert=require('node:assert/strict')
+module.exports=async(p,snap)=>{
+ const key=k=>p.keyboard.press(k),wait=ms=>p.waitForTimeout(ms),push=s=>p.locator(s).first().click({timeout:4200})
+ const test=await p.locator('.tourHead').count()
+ const errors=[]
+ p.on('pageerror',e=>errors.push(e.message))
+ const check=async label=>{
+  await snap('dynasty/'+label)
+  const x=await p.evaluate(()=>{const m=document.getElementById('modal')
+   return [m.scrollWidth-m.clientWidth,m.scrollHeight-m.clientHeight,m.querySelectorAll('[data-pin]').length,m.querySelector('h2')?.innerText,m.querySelector('.warNews')?.innerText]})
+  console.log(label,...x)
+  assert(x[0]<3);if(x[2]>0)assert(x[1]<4,'entire map should fit')
+ }
+ if(!test){await key('Enter');await p.waitForSelector('#stats',{timeout:6200});await snap('dynasty/home')}
+ await key('n');await check(test?'tourAtlas':'homeAtlas')
+ await push('[data-politics]')
+ await p.waitForSelector('[data-pin]',{timeout:8000})
+ await check(test?'first':'shared')
+ if(test){
+  await push('[data-advance]');await check('overnight')
+  await push('[data-list="lost"]')
+  await check('fall')
+  assert(await p.locator('.incident').count()>0)
+  await push('[data-time]');await check('then')
+  assert(await p.locator('[data-flight]').isDisabled())
+  await p.locator('[data-time]').last().click()
+  await push('[data-zoom="1"]')
+  await push('[data-zoom="0"]')
+  await push('[data-seat]')
+  await check('inspect')
+ }else assert(!await p.locator('[data-advance]').count())
+ await push('[data-flight]')
+ await wait(1300)
+ await snap('dynasty/'+(test?'city':'sharedCity'))
+ await key('l')
+ await p.waitForSelector('[data-pin]',{timeout:5100})
+ await key('n');await p.waitForSelector('[data-chart]',{timeout:4100})
+ await key('n')
+ await wait(200)
+ assert.equal(await p.locator('dialog[open]').count(),0)
+ assert.deepEqual(errors,[])
+ console.log('PASS map switch, historical selection, flight')
+}

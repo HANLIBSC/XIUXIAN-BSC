@@ -1,0 +1,40 @@
+const fs=require('node:fs')
+module.exports=async p=>{
+ fs.mkdirSync('dev/river',{recursive:true})
+ const wait=n=>p.waitForTimeout(n),k=a=>p.keyboard.press(a),snap=n=>p.screenshot({path:'dev/river/'+n+'.png'})
+ await wait(720);await snap('title')
+ await k('Enter');await p.locator('#stats').waitFor({timeout:7500});await wait(540);await snap('play')
+ await k('m');await wait(440);await snap('map')
+ await p.locator('[data-go=south]').click({timeout:3600})
+ await wait(460);await k('p');await wait(380)
+ await p.evaluate(()=>{
+  let surface=document.querySelector('#ocean'),stream=surface.captureStream(30)
+  const m=new MediaRecorder(stream,{mimeType:'video/mp4;codecs=avc1.4d002a',videoBitsPerSecond:15500000})
+  const bytes=[]
+  m.addEventListener('dataavailable',e=>bytes.push(e.data))
+  window.finish=()=>new Promise(resolve=>{
+   m.onstop=()=>{
+    const a=document.createElement('a')
+    a.href=URL.createObjectURL(new Blob(bytes,{type:'video/mp4'}))
+    a.download='Wenshan.mp4';a.click()
+    stream.getTracks().forEach(t=>t.stop());resolve()
+   }
+   m.stop()
+  })
+  m.start(500)
+ })
+ await wait(1200)
+ await p.keyboard.down('w')
+ await wait(1210);await snap('shore');await wait(1130);await snap('bridge');await wait(1280);await snap('past')
+ await wait(2770);await snap('beyond');await wait(1270);await snap('bay')
+ await p.keyboard.up('w');await wait(520)
+ await k('f');await p.locator('#action [data-go=interact]').waitFor({state:'attached',timeout:19000})
+ await wait(680)
+ await p.keyboard.down('Space');await wait(2050);await p.keyboard.up('Space')
+ await p.mouse.move(785,475);await p.mouse.down();await p.mouse.move(814,554,{steps:32});await p.mouse.up()
+ await wait(1620);await snap('high')
+ const download=p.waitForEvent('download',{timeout:9000})
+ await p.evaluate(()=>window.finish());await (await download).saveAs('dev/river/run.mp4')
+ await k('p')
+ console.log('film',fs.statSync('dev/river/run.mp4').size,'bytes',await p.locator('#place').innerText())
+}
